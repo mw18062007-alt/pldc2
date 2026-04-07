@@ -1,0 +1,2697 @@
+[
+    {
+        "id": 1,
+        "question": "Câu 1: Trong bộ máy Nhà nước CHXHCN Việt Nam thì Quốc hội là:",
+        "options": {
+            "A": "Cơ quan có quyền lập hiến, lập pháp",
+            "B": "Cơ quan quyền lực Nhà nước cao nhất",
+            "C": "Cơ quan đại biểu cao nhất của nhân dân",
+            "D": "Tất cả đều đúng"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 2,
+        "question": "Câu 2: Hình thức chính thể chuyên chế quân chủ được hiểu như thế nào",
+        "options": {
+            "A": "Vua (nữ hoàng) không có quyền lực mà chỉ là người đại diện về phương diện ngoại giao",
+            "B": "Quyền lực nhà nước được trao cho một cơ quan được thành lập theo chế độ bầu cử",
+            "C": "Bên cạnh nhà vua (nữ hoàng) có một cơ quan được thành lập theo quy định của Hiến pháp để hạn chế quyền lực của nhà vua (nữ hoàng)",
+            "D": "Toàn bộ quyền lực nhà nước tập trung vào tay một người đứng đầu là vua hoặc nữ hoàng"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 3,
+        "question": "Câu 3: Theo Hiến pháp hiện hành, bản chất của Nhà nước Việt Nam là:",
+        "options": {
+            "A": "Nhà nước pháp quyền XHCN",
+            "B": "Nhà nước của dân, do dân, vì dân",
+            "C": "Nhà nước pháp quyền XHCN, của dân, do dân và vì dân",
+            "D": "Nhà nước “kiểu mới”"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 4,
+        "question": "Câu 4: Thẩm quyền cho phép gia nhập quốc tịch, thôi quốc tịch, tước quốc tịch Việt Nam:",
+        "options": {
+            "A": "Chủ tịch nước",
+            "B": "Thủ tướng Chính phủ",
+            "C": "Chủ tịch Quốc hội",
+            "D": "Chánh án Toà án nhân dân tối cao"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 5,
+        "question": "Câu 5: Uỷ ban thường vụ Quốc hội có quyền ban hành những loại văn bản quy phạm nào?",
+        "options": {
+            "A": "Luật, nghị quyết",
+            "B": "Luật, pháp lệnh",
+            "C": "Pháp lệnh, nghị quyết",
+            "D": "Pháp lệnh, nghị quyết, nghị định"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 6,
+        "question": "Câu 6: Ở Việt Nam, cơ quan quyền lực cao nhất là:",
+        "options": {
+            "A": "Chính phủ",
+            "B": "Quốc hội",
+            "C": "Toà án nhân dân",
+            "D": "Viện kiểm sát nhân dân"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 7,
+        "question": "Câu 7: “Chính phủ, Ủy ban nhân dân, bộ, sở” là cơ quan nhà nước thuộc nhóm:",
+        "options": {
+            "A": "Cơ quan hành chính nhà nước",
+            "B": "Cơ quan xét xử",
+            "C": "Cơ quan quyền lực nhà nước",
+            "D": "Cơ quan kiểm sát"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 8,
+        "question": "Câu 8: Theo quan điểm của chủ nghĩa Mac Lenin thì nguyên nhân chủ yếu làm xuất hiện nhà nước là:",
+        "options": {
+            "A": "Do ý chí của con người trong xã hội",
+            "B": "Do có sự phân công lao động trong xã hội",
+            "C": "Do có sự phân hoá giai cấp và đấu tranh giai cấp trong xã hội",
+            "D": "Do ý chí của Thượng đế"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 9,
+        "question": "Câu 9: Hình thái kinh tế - xã hội nào chưa có Nhà nước?",
+        "options": {
+            "A": "Chiếm hữu nô lệ",
+            "B": "Tư bản chủ nghĩa",
+            "C": "Công xã nguyên thuỷ",
+            "D": "Cộng sản chủ nghĩa"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 10,
+        "question": "Câu 10: Cơ quan nào sau đây có chức năng quản lý hành chính nhà nước:",
+        "options": {
+            "A": "Quốc hội",
+            "B": "Chính phủ",
+            "C": "Ủy ban nhân dân các cấp",
+            "D": "Cả B và C đều đúng"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 11,
+        "question": "Câu 11: Cơ quan hành chính nhà nước bao gồm:",
+        "options": {
+            "A": "Quốc hội và Hội đồng nhân dân các cấp",
+            "B": "Toà án nhân dân và Việm kiểm sát nhân dân",
+            "C": "Chính phủ và Uỷ ban nhân dân các cấp",
+            "D": "Quốc hội và Chính phủ"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 12,
+        "question": "Câu 12: Lần phân công lao động xã hội đầu tiên trong xã hội cộng sản nguyên thuỷ:",
+        "options": {
+            "A": "Nông nghiệp tách khỏi thủ công nghiệp",
+            "B": "Chăn nuôi tách khỏi trồng trọt",
+            "C": "Trao đổi tách khỏi sản xuất",
+            "D": "Chăn nuôi tách khỏi sản xuất"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 13,
+        "question": "Câu 13: Khẳng định nào sau đây là sai khi nghiên cứu về nguồn gốc Nhà nước:",
+        "options": {
+            "A": "Nhà nước là hiện tượng xã hội mang tính lịch sử",
+            "B": "Nhà nước ra đời, tồn tại trong xã hội có giai cấp",
+            "C": "Nhà nước ra đời, tồn tại cùng với lịch sử xã hội loài người",
+            "D": "Thời kỳ xã hội loài người chưa có giai cấp thì Nhà nước chưa xuất hiện"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 14,
+        "question": "Câu 14: Chính phủ do:",
+        "options": {
+            "A": "Nhân dân bầu ra",
+            "B": "Quốc hội bầu ra",
+            "C": "Đảng bầu ra",
+            "D": "Nhà nước bầu ra"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 15,
+        "question": "Câu 15: Theo Hiến pháp Việt Nam, Thủ tướng Chính phủ nước CH XHCN Việt Nam:",
+        "options": {
+            "A": "Do nhân dân bầu",
+            "B": "Do Quốc hội bầu theo sự giới thiệu của Chủ tịch nước",
+            "C": "Do Chủ tịch Quốc hội bổ nhiệm",
+            "D": "Do Chính phủ bầu"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 16,
+        "question": "Câu 16: Hình thức Nhà nước Việt Nam dưới góc độ chính thể:",
+        "options": {
+            "A": "Hình thức chính thể quân chủ hạn chế",
+            "B": "Hình thức chính thể cộng hoà dân chủ tư sản",
+            "C": "Hình thức chính thể cộng hoà dân chủ",
+            "D": "Hình thức chính thể cộng hoà lưỡng tính"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 17,
+        "question": "Câu 17: Nhà nước CHXHCN Việt Nam là:",
+        "options": {
+            "A": "Nhà nước của giai cấp công nhân",
+            "B": "Nhà nước của nhân dân lao động",
+            "C": "Nhà nước mang bản chất giai cấp công nhân",
+            "D": "Cả A, B, C đều đúng"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 18,
+        "question": "Câu 18: Nhà nước ta là nhà nước của ai?",
+        "options": {
+            "A": "Đảng",
+            "B": "Quốc hội",
+            "C": "Nhân dân",
+            "D": "Chính phủ"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 19,
+        "question": "Câu 19: Uỷ ban nhân dân được tổ chức ở cấp nào?",
+        "options": {
+            "A": "Bốn cấp: Trung ương, tỉnh, huyện và xã",
+            "B": "Ba cấp: tỉnh, huyện và xã",
+            "C": "Hai cấp: tỉnh và xã",
+            "D": "Hai cấp: Trung ương và tỉnh"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 20,
+        "question": "Câu 20: Nhà nước Việt Nam dân chủ cộng hòa có chủ quyền quốc gia khi nào?",
+        "options": {
+            "A": "Năm 1930",
+            "B": "Năm 1945",
+            "C": "Năm 1954",
+            "D": "Năm 1975"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 21,
+        "question": "Câu 21: Một trong những bản chất của nhà nước là:",
+        "options": {
+            "A": "Nhà nước có chủ quyền quốc gia",
+            "B": "Đặt ra thuế và thu thuế dưới hình thức bắt buộc",
+            "C": "Tính xã hội",
+            "D": "Tất cả đều đúng"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 22,
+        "question": "Câu 22: Theo quy định của pháp luật Việt Nam thì Chính phủ là:",
+        "options": {
+            "A": "Cơ quan chấp hành của Quốc hội",
+            "B": "Cơ quan hành chính nhà nước cao nhất cả nước",
+            "C": "và B đều đúng",
+            "D": "Cơ quan hành pháp cao nhất của nước ta"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 23,
+        "question": "Câu 23: Chính phủ làm nhiệm vụ:",
+        "options": {
+            "A": "Biểu quyết thông qua Hiến pháp, luật",
+            "B": "Tổ chức thi hành Hiến pháp, luật",
+            "C": "Xét xử những ai vi phạm Hiến pháp, luật",
+            "D": "Ban hành Hiến pháp, luật"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 24,
+        "question": "Câu 24: Theo Hiến pháp Việt Nam, Chủ tịch nước có quyền:",
+        "options": {
+            "A": "Quyết định mọi vấn đề quan trọng của đất nước",
+            "B": "Lập hiến và lập pháp",
+            "C": "Thay mặt nhà nước để quyết định mọi vấn đề đối nội và đối ngoại",
+            "D": "Công bố Hiến pháp, luật và pháp lệnh"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 25,
+        "question": "Câu 25: Bộ Công thương là:",
+        "options": {
+            "A": "Cơ quan quyền lực",
+            "B": "Cơ quan hành chính",
+            "C": "Cơ quan xét xử",
+            "D": "Cơ quan kiểm sát"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 26,
+        "question": "Câu 26: Hoạt động nào sau đây thuộc chức năng của Viện kiểm sát?",
+        "options": {
+            "A": "Truy tố người phạm tội",
+            "B": "Xét xử",
+            "C": "Điều tra",
+            "D": "Cả ba hoạt động trên"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 27,
+        "question": "Câu 27: Hội đồng nhân nhân phường Long Bình là:",
+        "options": {
+            "A": "Cơ quan quyền lực",
+            "B": "Cơ quan hành chính",
+            "C": "Cơ quan xét xử",
+            "D": "Cơ quan kiểm sát"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 28,
+        "question": "Câu 28: Theo quy định của pháp luật, nhiệm kỳ của Quốc hội Việt Nam là:",
+        "options": {
+            "A": "3 năm",
+            "B": "4 năm",
+            "C": "5 năm",
+            "D": "6 năm"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 29,
+        "question": "Câu 29: Các nhà nước trong lịch sử có điểm giống nhau là gì?",
+        "options": {
+            "A": "Đều dựa trên cơ sở chế độ tư hữu",
+            "B": "Đều dựa trên cơ sở chế độ công hữu",
+            "C": "Đều có Đảng lãnh đạo",
+            "D": "Đều mang bản chất giai cấp và bản chất xã hội"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 30,
+        "question": "Câu 30: Cơ quan thường trực của Quốc hội nước ta là:",
+        "options": {
+            "A": "Uỷ ban kinh tế và ngân sách",
+            "B": "Uỷ ban thường vụ Quốc hội",
+            "C": "Uỷ ban Quốc hội",
+            "D": "Uỷ ban đối nội và đối ngoại"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 31,
+        "question": "Câu 31: Chủ thể nào sau đây không phải là cơ quan trong bộ máy Nhà nước?",
+        "options": {
+            "A": "Thanh tra Bộ tài chính",
+            "B": "Ban chấp hành trung ương Đảng",
+            "C": "Thanh tra Chính phủ",
+            "D": "Thanh tra Ngân hàng Nhà nước"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 32,
+        "question": "Câu 32: Trong bộ máy nhà nước Việt Nam thì:",
+        "options": {
+            "A": "Quốc hội có quyền ban hành tất cả các văn bản quy phạm pháp luật",
+            "B": "Chính phủ là cơ quan quyền lực nhà nước cao nhất",
+            "C": "Chính phủ là cơ quan chấp hành của Quốc hội",
+            "D": "Hội đồng nhân dân là cơ quan hành chính nhà nước ở địa phương"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 33,
+        "question": "Câu 33: Toà án nhân dân tỉnh Tây Ninh là:",
+        "options": {
+            "A": "Cơ quan quyền lực",
+            "B": "Cơ quan hành chính",
+            "C": "Cơ quan xét xử",
+            "D": "Cơ quan kiểm sát"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 34,
+        "question": "Câu 34: Nhà nước cộng hoà xã hội chủ nghĩa Việt Nam có hình thức cấu trúc nhà nước nào",
+        "options": {
+            "A": "Nhà nước liên bang",
+            "B": "Nhà nước liên minh",
+            "C": "Nhà nước “tự trị”",
+            "D": "Nhà nước đơn nhất"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 35,
+        "question": "Câu 35: Bộ máy Nhà nước CHXHCN Việt Nam gồm các loại cơ quan nào?",
+        "options": {
+            "A": "Quốc hội, Chính phủ, cơ quan xét xử",
+            "B": "Cơ quan quyền lực, cơ quan quản lý nhà nước, cơ quan xét xử, cơ quan kiểm sát",
+            "C": "Cơ quan lập pháp, cơ quan hành pháp, cơ quan tư pháp",
+            "D": "Tất cả đều đúng"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 36,
+        "question": "Câu 36: Nhà nước xuất hiện đầu tiên trong tiến trình phát triển của xã hội loài người là:",
+        "options": {
+            "A": "Nhà nước Tư sản",
+            "B": "Nhà nước Phong kiến",
+            "C": "Nhà nước Chủ nô",
+            "D": "Nhà nước Xã hội chủ nghĩa"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 37,
+        "question": "Câu 37: Uỷ ban nhân dân phường Long Bình là:",
+        "options": {
+            "A": "Cơ quan quyền lực",
+            "B": "Cơ quan hành chính",
+            "C": "Cơ quan xét xử",
+            "D": "Cơ quan kiểm sát"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 38,
+        "question": "Câu 38: Quốc hội là cơ quan duy nhất có quyền lập hiến, lập pháp vì:",
+        "options": {
+            "A": "Quốc hội là cơ quan quyết định những chính sách cơ bản về đối nội và đối ngoại",
+            "B": "Quốc hội là cơ quan quyền lực nhà nước cao nhất của nhà nước",
+            "C": "Quốc hội là cơ quan giám sát tối cao",
+            "D": "Cả A, B, C đều đúng"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 39,
+        "question": "Câu 39: Viện kiểm sát nhân dân Thành phố Hồ Chí Minh là:",
+        "options": {
+            "A": "Cơ quan quyền lực",
+            "B": "Cơ quan hành chính",
+            "C": "Cơ quan xét xử",
+            "D": "Cơ quan kiểm sát"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 40,
+        "question": "Câu 40: Cục thuế Thành phố là:",
+        "options": {
+            "A": "Cơ quan quyền lực",
+            "B": "Cơ quan hành chính",
+            "C": "Cơ quan xét xử",
+            "D": "Cơ quan kiểm sát"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 41,
+        "question": "Câu 41: Bộ máy Nhà nước Việt Nam bao gồm:",
+        "options": {
+            "A": "Hệ thống cơ quan quyền lực nhà nước",
+            "B": "Hệ thống cơ quan xét xử và kiểm sát",
+            "C": "Hệ thống cơ quan hành chính Nhà nước",
+            "D": "Cả A, B, và C"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 42,
+        "question": "Câu 42: Chủ thể nào sau đây là người đứng đầu cơ quan thực hành quyền công tố?",
+        "options": {
+            "A": "Chánh án Toà án Nhân dân tối cao",
+            "B": "Thủ tướng Chính phủ",
+            "C": "Chủ tịch nước",
+            "D": "Viện trưởng Viện kiểm sát Nhân dân tối cao"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 43,
+        "question": "Câu 43: Theo pháp luật Việt Nam hiện hành, chức năng của Viện kiểm sát nhân dân là:",
+        "options": {
+            "A": "Công tố, luận tội",
+            "B": "Công tố, kiểm sát chung",
+            "C": "Công tố, kiểm sát hoạt động tư pháp",
+            "D": "Công tố, giám sát, kiểm tra"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 44,
+        "question": "Câu 44: Bản chất Nhà nước CHXHCN Việt Nam được thể hiện:",
+        "options": {
+            "A": "Là Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+            "B": "Tất cả quyền lực Nhà nước thuộc về nhân dân",
+            "C": "Nhân dân được kiểm tra, giám sát hoạt động của các cơ quan nhà nước",
+            "D": "Tất cả đều đúng"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 45,
+        "question": "Câu 45: Nhà nước tồn tại với mục đích gì?",
+        "options": {
+            "A": "Bảo vệ lợi ích của giai cấp thống trị",
+            "B": "Duy trì trật tự và quản lý xã hội",
+            "C": "Bảo đảm sự thống trị của giai cấp này đối với giai cấp khác",
+            "D": "Cả A, B và C đều đúng"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 46,
+        "question": "Câu 46: Cơ quan nào trong bộ máy Nhà nước Việt Nam có quyền hành pháp?",
+        "options": {
+            "A": "Quốc hội",
+            "B": "Chính phủ",
+            "C": "Toà án",
+            "D": "Viện kiểm sát"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 47,
+        "question": "Câu 47: Trong lịch sử loài người đã tồn tại mấy kiểu Nhà nước",
+        "options": {
+            "A": "6",
+            "B": "5",
+            "C": "4",
+            "D": "3"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 48,
+        "question": "Câu 48: Cơ quan nào không thuộc Chính phủ:",
+        "options": {
+            "A": "Bộ",
+            "B": "Uỷ ban thường vụ Quốc hội",
+            "C": "Cơ quan ngang bộ",
+            "D": "Cơ quan thuộc Chính phủ"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 49,
+        "question": "Câu 49: Bộ và Cơ quan ngang Bộ là cơ quan thuộc nhóm:",
+        "options": {
+            "A": "Cơ quan hành chính nhà nước",
+            "B": "Cơ quan xét xử",
+            "C": "Cơ quan quyền lực nhà nước",
+            "D": "Cơ quan kiểm sát"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 50,
+        "question": "Câu 50: Theo Hiến pháp Việt Nam, Quốc hội là:",
+        "options": {
+            "A": "Cơ quan duy nhất trong bộ máy nhà nước trực tiếp nhận và thực hiện quyền lực nhà nước do nhân dân cả nước trao cho thông qua chế độ bầu cử theo nguyên tắc phổ thông, bình đẳng, trực tiếp và bỏ phiếu kín",
+            "B": "Cơ quan quyền lực nhà nước cao nhất quyết định những vấn đề quan trọng nhất của đất nước về đối nội và đối ngoại",
+            "C": "Cơ quan có vị trí pháp lý cao nhất trong quan hệ với các cơ quan khác",
+            "D": "Tất cả đều đúng"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 1,
+        "question": "Câu 1: Hội đồng nhân dân cấp tỉnh có quyền ban hành loại văn bản nào:",
+        "options": {
+            "A": "Quyết định",
+            "B": "Nghị quyết",
+            "C": "Nghị định",
+            "D": "Cả ba"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 2,
+        "question": "Câu 2: Trong xã hội cộng sản nguyên thuỷ, các mối quan hệ xã hội được điều chỉnh bởi:",
+        "options": {
+            "A": "Tập quán, tín điều",
+            "B": "Quy phạm pháp luật",
+            "C": "Văn bản quy phạm pháp luật",
+            "D": "Tất cả đều sai"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 3,
+        "question": "Câu 3: Hình thức trách nhiệm nghiêm khắc nhất theo quy định của pháp luật Việt Nam là?",
+        "options": {
+            "A": "Trách nhiệm kỷ luật",
+            "B": "Trách nhiệm hành chính",
+            "C": "Trách nhiệm dân sự",
+            "D": "Trách nhiệm hình sự"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 4,
+        "question": "Câu 4: Lịch sử xã hội loài người đã trải qua bao nhiêu kiểu nhà nước và pháp luật:",
+        "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 5,
+        "question": "Câu 5: Văn bản nào dưới đây quy định mội cách cơ bản về chế độ chính trị, chế độ kinh tế, văn hoá, xã hội và tổ chức bộ máy Nhà nước:",
+        "options": {
+            "A": "Luật tổ chức Quốc hội",
+            "B": "Luật tổ chức Chính phủ",
+            "C": "Luật tổ chức HĐND và UBND",
+            "D": "Hiến pháp"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 6,
+        "question": "Câu 6: Ở Việt Nam, bộ máy nhà nước được tổ chức dưới hình thức:",
+        "options": {
+            "A": "Tập quyền XHCN",
+            "B": "Phân quyền",
+            "C": "Tam quyền phân lập",
+            "D": "Tất cả đều sai"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 7,
+        "question": "Câu 7: Bộ máy nhà nước XHCN và Bộ máy Nhà nước tư sản khác nhau ở chỗ:",
+        "options": {
+            "A": "Nhà nước tư bản không có cơ quan hành pháp",
+            "B": "Nhà nước XHCN không có cơ quan tư pháp",
+            "C": "Nhà nước tư bản không có cơ quan tư pháp",
+            "D": "Nhà nước XHCN không tổ chức theo nguyên tắc phân chia quyền lực"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 8,
+        "question": "Câu 8: Nhà nước và pháp luật là hai hiện tượng xã hội thuộc:",
+        "options": {
+            "A": "Cơ sở hạ tầng",
+            "B": "Kiến trúc thượng tầng",
+            "C": "Quan hệ sản xuất",
+            "D": "Lực lượng sản xuất"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 9,
+        "question": "Câu 9: Đặc trưng nào sau đây không phải là đặc trưng của pháp luật:",
+        "options": {
+            "A": "Tính bắt buộc chung",
+            "B": "Tính xác định chặt chẽ về mặt hình thức",
+            "C": "Tính đảm bảo được thực hiện bằng Nhà nước",
+            "D": "Tính giai cấp và tính xã hội"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 10,
+        "question": "Câu 10: Vai trò của pháp luật nước ta là:",
+        "options": {
+            "A": "Công cụ thực hiện đường lối chính sách của Đảng",
+            "B": "Công cụ thực hiện quyền làm chủ của nhân dân",
+            "C": "Công cụ quản lý của nhà nước",
+            "D": "A, B và C đều đúng"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 11,
+        "question": "Câu 11: Pháp luật là:",
+        "options": {
+            "A": "Hệ thống các quy tắc xử sự chung do Nhà nước ban hành",
+            "B": "Hệ thống các quan hệ xã hội do Nhà nước ban hành",
+            "C": "Hệ thống các quy tắc xử sự chung do Chính phủ ban hành",
+            "D": "Hệ thống các quan hệ xã hội do Chính phủ ban hành"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 12,
+        "question": "Câu 12: Pháp luật được biểu hiện cụ thể là:",
+        "options": {
+            "A": "Những văn bản quy phạm pháp luật",
+            "B": "Những quy phạm pháp luật",
+            "C": "Luật",
+            "D": "Hiến pháp"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 13,
+        "question": "Câu 13: Đâu là các hình thức pháp luật?",
+        "options": {
+            "A": "Tập quán pháp, tiền lệ pháp, học lý",
+            "B": "Học lý, tập quán pháp, văn bản pháp luật",
+            "C": "Văn bản pháp luật, học lý, tiền lệ pháp",
+            "D": "Tập quán pháp, tiền lệ pháp, văn bản pháp luật"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 14,
+        "question": "Câu 14: Cách thức và trình tự lập ra các cơ quan quyền lực tối cao của Nhà nước?",
+        "options": {
+            "A": "Hình thức Nhà nước",
+            "B": "Chế độ chính trị",
+            "C": "Hình thức cấu trúc Nhà nước",
+            "D": "Hình thức chính thể"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 15,
+        "question": "Câu 15: Chức năng nào không phải là chức năng của pháp luật:",
+        "options": {
+            "A": "Chức năng điều chỉnh các quan hệ xã hội",
+            "B": "Chức năng xây dựng và bảo vệ tổ quốc",
+            "C": "Chức năng bảo vệ các quan hệ xã hội",
+            "D": "Chức năng giáo dục"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 16,
+        "question": "Câu 16: Đâu không phải là bộ phận của quy phạm pháp luật?",
+        "options": {
+            "A": "Chế định",
+            "B": "Quy định",
+            "C": "Giả định",
+            "D": "Chế tài"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 17,
+        "question": "Câu 17: Khẳng định nào sau đây là đúng khi nghiên cứu về chức năng của pháp luật?",
+        "options": {
+            "A": "Pháp luật điều chỉnh tất cả mọi quan hệ xã hội",
+            "B": "Pháp luật là công cụ hữu hiệu để bảo vệ lợi ích của mọi giai cấp, tầng lớp và mọi cá nhân trong xã hội",
+            "C": "Pháp luật sinh ra là nhằm cưỡng chế đối với con người",
+            "D": "Pháp luật điều chỉnh các quan hệ xã hội mang tính chất quan trọng phổ biến"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 18,
+        "question": "Câu 18: Văn bản quy phạm pháp luật được áp dụng bao nhiêu lần trong thực tiễn đời sống?",
+        "options": {
+            "A": "Một lần",
+            "B": "Hai lần",
+            "C": "Nhiều lần",
+            "D": "Tất cả đều sai"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 19,
+        "question": "Câu 19: Nhà nước thừa nhận các quyết định của cơ quan hành chính hay cơ quan xét xử khi giải quyết những vụ việc cụ thể làm khuôn mẫu áp dụng đối với các vụ việc tương tự là hình thức:",
+        "options": {
+            "A": "Văn bản pháp luật",
+            "B": "Tập quán pháp",
+            "C": "Học lý",
+            "D": "Tiền lệ pháp"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 20,
+        "question": "Câu 20: Pháp luật là phương tiện để:",
+        "options": {
+            "A": "Bảo vệ các quyền, lợi ích hợp pháp của công dân",
+            "B": "Nhà nước sử dụng làm công cụ chủ yếu quản lý mọi mặt đời sống xã hội",
+            "C": "Hoàn thiện bộ máy nhà nước và tạo lập mối quan hệ ngoại giao",
+            "D": "Cả A, B, C đều đúng"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 21,
+        "question": "Câu 21: Cấu trúc của quy phạm pháp luật bao gồm bao nhiêu bộ phận?",
+        "options": {
+            "A": "3",
+            "B": "4",
+            "C": "5",
+            "D": "6"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 22,
+        "question": "Câu 22: Bộ phận nêu lên những chủ thể (cá nhân, tổ chức) và hoàn cảnh của chủ thể cần có những xử sự theo quy định của nhà nước là:",
+        "options": {
+            "A": "Chế định",
+            "B": "Quy định",
+            "C": "Giả định",
+            "D": "Chế tài"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 23,
+        "question": "Câu 23: Đưa vào cơ sở chữa bệnh là thuộc:",
+        "options": {
+            "A": "Chế tài dân sự",
+            "B": "Chế tài kỷ luật",
+            "C": "Chế tài hành chính",
+            "D": "Chế tài hình sự"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 24,
+        "question": "Câu 24: Văn bản nào có hiệu lực cao nhất trong các loại văn bản sau của hệ thống VBQPPL tại Việt Nam:",
+        "options": {
+            "A": "Pháp lệnh",
+            "B": "Chỉ thị",
+            "C": "Bộ Luật",
+            "D": "Thông tư"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 25,
+        "question": "Câu 25: Việc thực hiện pháp luật được đảm bảo bằng:",
+        "options": {
+            "A": "Giáo dục tuyên truyền phổ biến pháp luật",
+            "B": "Cưỡng chế nhà nước",
+            "C": "Hệ thống các cơ quan bảo vệ pháp luật của Nhà nước",
+            "D": "Cả A, B, C đều đúng"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 26,
+        "question": "Câu 26: Toà án nhân dân đưa các vụ án đi xét xử lưu động thể hiện chủ yếu chức năng nào của pháp luật?",
+        "options": {
+            "A": "Chức năng điều chỉnh các quan hệ xã hội",
+            "B": "Chức năng bảo vệ các quan hệ xã hội",
+            "C": "Chức năng giáo dục",
+            "D": "Chức năng xây dựng ý thức xã hội"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 27,
+        "question": "Câu 27: Pháp luật không tồn tại trong xã hội nào sau đây?",
+        "options": {
+            "A": "Xã hội không có tư hữu",
+            "B": "Xã hội không có giai cấp",
+            "C": "Xã hội không có nhà nước",
+            "D": "Cả A, B, C đều đúng"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 28,
+        "question": "Câu 28: Pháp luật có chức năng:",
+        "options": {
+            "A": "Là phương tiện chủ yếu để quản lý mọi mặt đời sống xã hội",
+            "B": "Điều chỉnh và bảo vệ các quan hệ xã hội quan trọng",
+            "C": "Là cơ sở để hoàn thiện bộ máy nhà nước",
+            "D": "Cả A, B, C đều đúng"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 29,
+        "question": "Câu 29: Hình thức pháp luật nào ra đời đầu tiên?",
+        "options": {
+            "A": "Tập quán pháp",
+            "B": "Học lý",
+            "C": "Tiền lệ pháp",
+            "D": "Văn bản pháp luật"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 30,
+        "question": "Câu 30: Một trong những phương tiện đảm bảo thực hiện các quy định pháp luật?",
+        "options": {
+            "A": "Giả định",
+            "B": "Chế tài",
+            "C": "Quy định",
+            "D": "Cả ba"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 31,
+        "question": "Câu 31: Quốc hội có thẩm quyền ban hành:",
+        "options": {
+            "A": "Hiến pháp",
+            "B": "Bộ luật, luật",
+            "C": "Nghị quyết",
+            "D": "Tất cả"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 32,
+        "question": "Câu 32: Nhận định nào sau đây là sai?",
+        "options": {
+            "A": "Pháp luật được biểu hiện cụ thể là những quy phạm pháp luật",
+            "B": "Bản chất của pháp luật là tính giai cấp, tính xã hội",
+            "C": "Nhà nước và pháp luật không cùng xuất hiện",
+            "D": "Sự tồn tại và phát triển của Nhà nước và pháp luật gắn liền với sự tồn tại và đấu tranh giai cấp"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 33,
+        "question": "Câu 33: Theo chủ nghĩa Mác – Lênin, nhà nước và pháp luật là hai hiện tượng xã hội:",
+        "options": {
+            "A": "Cùng phát sinh, phát triển, cùng tồn tại và tiêu vong.",
+            "B": "Luôn luôn phát sinh, phát triển và tồn tại cùng với xã hội loài người",
+            "C": "Nhà nước có thể bị tiêu vong còn pháp luật thì tồn tại mãi mãi",
+            "D": "Pháp luật có thể bị mất đi còn nhà nước thì cùng tồn tại với xã hội loài người"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 34,
+        "question": "Câu 34: Pháp luật thể hiện ý chí của … trong xã hội.",
+        "options": {
+            "A": "Tất cả các giai cấp",
+            "B": "Giai cấp thống trị",
+            "C": "Giai cấp nắm quyền lực nhà nước",
+            "D": "và C đều đúng"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 35,
+        "question": "Câu 35: Các thuộc tính của pháp luật là:",
+        "options": {
+            "A": "Tính quy phạm phổ biến",
+            "B": "Tính xác định chặt chẽ về mặt hình thức",
+            "C": "Cả A và B đều đúng",
+            "D": "Cả A và B đều sai"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 1,
+        "question": "Câu 1: Về mặt cấu trúc, mỗi một QPPL:",
+        "options": {
+            "A": "Phải có ba bộ phận cấu thành",
+            "B": "Phải có ít nhất hai bộ phận trong ba bộ phận",
+            "C": "Chỉ cần có một trong ba bộ phận nêu trên",
+            "D": "Tất cả đều sai"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 2,
+        "question": "Câu 2: Xét về độ tuổi, người có năng lực hành vi dân sự đầy đủ:",
+        "options": {
+            "A": "Từ đủ 16 tuổi",
+            "B": "Từ đủ 18 tuổi",
+            "C": "Từ đủ 21 tuổi",
+            "D": "Từ đủ 25 tuổi"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 3,
+        "question": "Câu 3: Khẳng định nào sau đây là đúng:",
+        "options": {
+            "A": "Điều luật là phần tử cấu thành nhỏ nhất của hệ thống pháp luật",
+            "B": "Quy phạm pháp luật là phần tử cấu thành nhỏ nhất của hệ thống pháp luật",
+            "C": "Cả điều luật và quy phạm pháp luật là phần tử cấu thành nhỏ nhất của hệ thống pháp luật",
+            "D": "Cả A, B và C đều sai"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 4,
+        "question": "Câu 4: Tính quy phạm phổ biến là thuộc tính (đặc trưng) của:",
+        "options": {
+            "A": "Quy phạm pháp luật",
+            "B": "Quy phạm đạo đức",
+            "C": "Quy phạm tôn giáo",
+            "D": "Quy phạm tập quán"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 5,
+        "question": "Câu 5: Cơ quan nào có thẩm quyền hạn chế năng lực hành vi của công dân?",
+        "options": {
+            "A": "Viện kiểm sát nhân nhân",
+            "B": "Toà án nhân dân",
+            "C": "Hội đồng nhân dân",
+            "D": "Quốc hội"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 6,
+        "question": "Câu 6:  QPPL là cách xử sự do Nhà nước quy định để?",
+        "options": {
+            "A": "Áp dụng cho một lần duy nhất và hết hiệu lực sau lần áp dụng đó",
+            "B": "Áp dụng cho một lần duy nhất và vẫn còn hiệu lực cho những lần áp dụng sau đó",
+            "C": "Áp dụng cho nhiều lần và vẫn còn hiệu lực cho những lần áp dụng sau đó",
+            "D": "Áp dụng cho nhiều lần và hết hiệu lực sau lần áp dụng đó"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 7,
+        "question": "Câu 7: Để xác định tính đồng bộ của hệ thống pháp luật đòi hỏi các yếu tố tạo thành hệ thống pháp luật phải có sự thống nhất với nhau. Điều này được biểu hiện ở yêu cầu nào?",
+        "options": {
+            "A": "Đồng bộ giữa các ngành luật",
+            "B": "Đồng bộ giữa các văn bản",
+            "C": "Đồng bộ trong bản thân các ngành luật",
+            "D": "Cả A, B và C đều đúng"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 8,
+        "question": "Câu 8: Tính xác định chặt chẽ về mặt hình thức là đặc trưng của:",
+        "options": {
+            "A": "Quy phạm đạo đức",
+            "B": "Quy phạm tập quán",
+            "C": "Quy phạm pháp luật",
+            "D": "Quy phạm tôn giáo"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 9,
+        "question": "Câu 9: Chế định pháp luật được hiểu là:",
+        "options": {
+            "A": "Tổng hợp các quan hệ pháp luật điều chỉnh các quan hệ xã hội cùng loại",
+            "B": "Tổng hợp các quan hệ pháp luật điều chỉnh các quan hệ xã hội cùng tính chất",
+            "C": "Tổng hợp các quan hệ pháp luật điều chỉnh các quan hệ xã hội cùng loại, cùng tính chất",
+            "D": "Cả A, B, C đều sai"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 10,
+        "question": "Câu 10: Chế tài có các loại sau:",
+        "options": {
+            "A": "Chế tài hình sự và chế tài hành chính",
+            "B": "Chế tài hình sự, chế tài hành chính và chế tài dân sự",
+            "C": "Chế tài hình sự, chế tài hành chính, chế tài kỷ luật và chế tài dân sự",
+            "D": "Chế tài hình sự, chế tài hành chính, chế tài kỷ luật, chế tài dân sự và chế tài bắt buộc"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 11,
+        "question": "Câu 11: Hình thức biểu hiện bên ngoài của hệ thống pháp luật được cấu thành từ:",
+        "options": {
+            "A": "Các quy phạm pháp luật",
+            "B": "Các loại văn bản pháp luật",
+            "C": "Các văn bản quy phạm pháp luật",
+            "D": "Các ngành luật"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 12,
+        "question": "Câu 12: Hiệu lực của văn bản quy phạm pháp luật gồm:",
+        "options": {
+            "A": "Hiệu lực về thời gian và hiệu lực về không gian",
+            "B": "Hiệu lực về không gian và hiệu lực về đối tượng áp dụng",
+            "C": "Hiệu lực về thời gian và hiệu lực về đối tượng áp dụng",
+            "D": "Hiệu lực về thời gian, không gian và đối tượng áp dụng"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 13,
+        "question": "Câu 13: Tiêu chuẩn để xác định mức độ hoàn thiện của hệ  thống pháp luật là:",
+        "options": {
+            "A": "Tính toàn diện; tính đồng bộ; tính phù hợp",
+            "B": "Tính toàn diện; tính đồng bộ; trình độ kỹ thuật pháp lý",
+            "C": "Tính đồng bộ; tính phù hợp; trình độ kỹ thuật pháp lý",
+            "D": "Tính toàn diện; tính đồng bộ; tính phù hợp; trình độ kỹ thuật pháp lý"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 14,
+        "question": "Câu 14: Phần tử cấu thành nhỏ nhất của hệ thống pháp luật:",
+        "options": {
+            "A": "Giả định hoặc quy định hoặc chế tài",
+            "B": "Điều luật",
+            "C": "Quy phạm pháp luật",
+            "D": "Tất cả đều sai"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 15,
+        "question": "Câu 15: Quy phạm nào có chức năng điều chỉnh các quan hệ xã hội:",
+        "options": {
+            "A": "Quy phạm đạo đức",
+            "B": "Quy phạm pháp luật",
+            "C": "Quy phạm của tôn giáo",
+            "D": "Cả A , B và C đều đúng"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 16,
+        "question": "Câu 16: Hệ thống cấu trúc bên trong của pháp luật có ba thành tố ở ba cấp độ khác nhau. Hãy cho biết các thành tố đó là gì?",
+        "options": {
+            "A": "Quy phạm pháp luật, giả định, chế tài",
+            "B": "Quy phạm pháp luật, chế định luật, ngành luật",
+            "C": "Ngành luật, quy định, chế tài",
+            "D": "Chế định pháp luật, giả định, quy định"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 17,
+        "question": "Câu 17: Sự kiện pháp lý có thể:",
+        "options": {
+            "A": "Làm phát sinh một quan hệ pháp luật cụ thể",
+            "B": "Làm thay đổi một quan hệ pháp luật cụ thể",
+            "C": "Làm chấm dứt một quan hệ pháp luật cụ thể",
+            "D": "Tất cả đều đúng"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 18,
+        "question": "Câu 18: Cấu trúc bên trong của hệ thống pháp luật được hợp thành từ những yếu tố nào?",
+        "options": {
+            "A": "Quy phạm pháp luật",
+            "B": "Chế định pháp luật",
+            "C": "Ngành luật",
+            "D": "Bao gồm cả A, B, C"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 19,
+        "question": "Câu 19: Hành vi là:",
+        "options": {
+            "A": "Những hiện tượng của đời sống khách quan xảy ra không phụ thuộc vào ý chí con người",
+            "B": "Những sự kiện xảy ra phụ thuộc trực tiếp vào ý chí con người",
+            "C": "Cả a và b đúng",
+            "D": "Cả a và b sai"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 20,
+        "question": "Câu 20: Đáp án nào không phải là ngành luật trong hệ thống pháp luật Việt Nam:",
+        "options": {
+            "A": "Ngành luật tài chính",
+            "B": "Ngành luật dân sự",
+            "C": "Ngành luật đất đai",
+            "D": "Ngành luật doanh nghiệp"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 21,
+        "question": "Câu 21: Các dấu hiệu của văn bản quy phạm pháp luật:",
+        "options": {
+            "A": "Có tính bắt buộc chung",
+            "B": "Được áp dụng nhiều lần",
+            "C": "Cả a và b đúng",
+            "D": "Cả a và b sai"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 22,
+        "question": "Câu 22: Trong xã hội có giai cấp, quy phạm nào sau đây có vai trò quan trọng nhất đối với việc duy trì trật tự xã hội?",
+        "options": {
+            "A": "Quy phạm tập quán",
+            "B": "Quy phạm tôn giáo",
+            "C": "Quy phạm pháp luật",
+            "D": "Quy phạm đạo đức"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 23,
+        "question": "Câu 23: Khẳng định nào sau đây là đúng:",
+        "options": {
+            "A": "Muốn trở thành chủ thể quan hệ pháp luật trước hết phải là chủ thể pháp luật",
+            "B": "Đã là chủ thể quan hệ pháp luật thì là chủ thể pháp luật",
+            "C": "Đã là chủ thể quan hệ pháp luật thì có thể là chủ thể pháp luật, có thể không phải là chủ thể pháp luật",
+            "D": "và B"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 24,
+        "question": "Câu 24: … là tổng thể các quy phạm pháp luật có mối liên hệ nội tại thống nhất với nhau, được phân thành các chế định pháp luật, các ngành luật và được thể hiện trong các văn bản quy phạm pháp luật do nhà nước ban hành.",
+        "options": {
+            "A": "Quan hệ pháp luật",
+            "B": "Hệ thống pháp luật",
+            "C": "Quy phạm pháp luật",
+            "D": "Ngành luật"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 25,
+        "question": "Câu 25: Điều kiện để làm phát sinh, thay đổi hay chấm dứt một quan hệ pháp luật:",
+        "options": {
+            "A": "Khi có QPPL điều chỉnh QHXH tương ứng",
+            "B": "Khi xuất hiện chủ thể pháp luật trong trường hợp cụ thể",
+            "C": "Khi xảy ra sự kiện pháp lý",
+            "D": "Cả ba đáp án"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 26,
+        "question": "Câu 26: Văn bản Quy phạm pháp luật có tên gọi nào sau đây không do Quốc hội ban hành?",
+        "options": {
+            "A": "Nghị quyết",
+            "B": "Thông tư",
+            "C": "Luật",
+            "D": "Bộ luật"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 27,
+        "question": "Câu 27: Sự biến là:",
+        "options": {
+            "A": "Những hiện tượng của đời sống khách quan xảy ra không phụ thuộc vào ý chí con người",
+            "B": "Những sự kiện xảy ra phụ thuộc trực tiếp vào ý chí con người",
+            "C": "Những sự kiện xảy ra có thể phụ thuộc trực tiếp vào ý chí con người hoặc không phụ thuộc vào ý chí con người, tùy theo từng trường hợp cụ thể",
+            "D": "Cả A, B và C đều sai"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 28,
+        "question": "Câu 28: Căn cứ để phân  định các ngành luật là:",
+        "options": {
+            "A": "Những nguyên tắc phổ biến của ngành luật đó.",
+            "B": "Đối tượng điều chỉnh và phương pháp điều chỉnh.",
+            "C": "Nguồn của pháp luật.",
+            "D": "Các văn bản quy phạm pháp luật của ngành luật đó"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 29,
+        "question": "Câu 29: Uỷ ban nhân dân cấp huyện có thể ban hành văn bản quy phạm pháp luật nào?",
+        "options": {
+            "A": "Thông tư",
+            "B": "Quyết định",
+            "C": "Nghị quyết",
+            "D": "Pháp lệnh"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 30,
+        "question": "Câu 30: Ủy ban Nhân dân có quyền ban hành những loại văn bản quy phạm pháp luật nào:",
+        "options": {
+            "A": "Nghị định, nghị quyết",
+            "B": "Quyết định, chỉ thị",
+            "C": "Quyết định, chỉ thị, thông tư",
+            "D": "Nghị định, nghị quyết, quyết định"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 31,
+        "question": "Câu 31: Văn bản nào có hiệu lực cao nhất trong trong số các loại văn bản sau của HTPL Việt Nam:",
+        "options": {
+            "A": "Quyết định",
+            "B": "Hiến pháp",
+            "C": "Thông tư",
+            "D": "Chỉ thị"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 32,
+        "question": "Câu 32: Đạo luật nào dưới đây quy định một cách cơ bản về chế độ chính trị, chế độ kinh tế, văn hóa, xã hội và tổ chức bộ máy nhà nước:",
+        "options": {
+            "A": "Bộ luật dân sự",
+            "B": "Bộ luật hình sự",
+            "C": "Hiến pháp",
+            "D": "Cả A, B và C đều đúng"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 33,
+        "question": "Câu 33: … là hệ thống các quy phạm pháp luật điều chỉnh các quan hệ  xã hội phát sinh trong một lĩnh vực nhất định của đời sống xã hội.",
+        "options": {
+            "A": "Hệ thống pháp luật",
+            "B": "Ngành luật",
+            "C": "Chế định pháp luật",
+            "D": "Pháp luật"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 34,
+        "question": "Câu 34: Năng lực pháp luật là:",
+        "options": {
+            "A": "Khả năng của chủ thể có được các quyền chủ thể và mang các nghĩa vụ pháp lý mà nhà nước thừa nhận",
+            "B": "Khả năng của chủ thể được nhà nước thừa nhận, bằng các hành vi của mình thực hiện các quyền chủ thể và nghĩa vụ pháp lý, tham gia vào các QHPL",
+            "C": "Cả a và b đều đúng",
+            "D": "Cả a và b đều sai"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 35,
+        "question": "Câu 35: Bộ phận nào sau đây không thể thiếu trong một quy phạm pháp luật?",
+        "options": {
+            "A": "Bộ phận giả định và bộ phận chế tài",
+            "B": "Bộ phận giả định",
+            "C": "Bộ phận quy định",
+            "D": "Bộ phận chế tài"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 36,
+        "question": "Câu 36: Văn bản nào sau đây không phải là văn bản quy phạm pháp luật?",
+        "options": {
+            "A": "Nghị quyết của Quốc hội",
+            "B": "Quyết định của Ủy ban nhân dân cấp tỉnh",
+            "C": "Thông tư của Chánh án Tòa án nhân dân tối cao",
+            "D": "Điều lệ của công ty"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 37,
+        "question": "Câu 37: Văn bản Quy phạm pháp luật nào sau đây do Thủ tướng Chính phủ ban hành?",
+        "options": {
+            "A": "Quyết định",
+            "B": "Thông tư",
+            "C": "Luật",
+            "D": "Nghị quyết"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 38,
+        "question": "Câu 38: Đâu không phải là đặc điểm của quan hệ pháp luật?",
+        "options": {
+            "A": "Mang tính ý chí",
+            "B": "Phát sinh trên cơ sở quy phạm pháp luật",
+            "C": "Mang tính bình đẳng, thoả thuận",
+            "D": "Các bên chủ thể tham gia quan hệ pháp luật thực hiện các quyền và nghĩa vụ pháp lý"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 39,
+        "question": "Câu 39: Thứ tự trình bày các bộ phận giả định, quy định, chế tài của quy phạm pháp luật là:",
+        "options": {
+            "A": "Giả định – Quy định – Chế tài",
+            "B": "Quy định – Chế tài – Giả định",
+            "C": "Giả định – Chế tài – Quy định",
+            "D": "Không nhất thiết phải như A, B, C"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 40,
+        "question": "Câu 40: Chính phủ có quyền ban hành những loại văn bản pháp luật nào:",
+        "options": {
+            "A": "Luật, pháp lệnh",
+            "B": "Pháp lệnh, nghị quyết",
+            "C": "Nghị định",
+            "D": "Nghị quyết, nghị định, quyết định"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 1,
+        "question": "Câu 1: Về mặt cấu trúc, mỗi một QPPL:",
+        "options": {
+            "A": "Phải có ba bộ phận cấu thành",
+            "B": "Phải có ít nhất hai bộ phận trong ba bộ phận",
+            "C": "Chỉ cần có một trong ba bộ phận nêu trên",
+            "D": "Tất cả đề sai"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 2,
+        "question": "Câu 2: Chế định “hình phạt” thuộc ngành luật nào?",
+        "options": {
+            "A": "Ngành luật lao động",
+            "B": "Ngành luật hành chính",
+            "C": "Ngành luật hình sự",
+            "D": "Ngành luật tố tụng hình sự"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 3,
+        "question": "Câu 3: Xét về độ tuổi, người có năng lực hành vi dân sự đầy đủ:",
+        "options": {
+            "A": "Từ đủ 16 tuổi",
+            "B": "Từ đủ 18 tuổi",
+            "C": "Từ đủ 21 tuổi",
+            "D": "Từ đủ 25 tuổi"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 4,
+        "question": "Câu 4: Cơ quan nào có thẩm quyền hạn chế năng lực hành vi của công dân?",
+        "options": {
+            "A": "Viện kiểm sát nhân nhân",
+            "B": "Toà án nhân dân",
+            "C": "Hội đồng nhân dân",
+            "D": "Quốc hội"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 5,
+        "question": "Câu 5: QPPL là cách xử sự do Nhà nước quy định để?",
+        "options": {
+            "A": "Áp dụng cho một lần duy nhất và hết hiệu lực sau lần áp dụng đó",
+            "B": "Áp dụng cho một lần duy nhất và vẫn còn hiệu lực cho những lần áp dụng sau đó",
+            "C": "Áp dụng cho nhiều lần và vẫn còn hiệu lực cho những lần áp dụng sau đó",
+            "D": "Áp dụng cho nhiều lần và hết hiệu lực sau lần áp dụng đó"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 6,
+        "question": "Câu 6: Ở Việt Nam, đâu là nhận định đúng về bộ máy nhà nước:",
+        "options": {
+            "A": "Tập quyền XHCN",
+            "B": "Bao gồm cơ quan quyền lực, cơ quan hành pháp",
+            "C": "Bao gồm cơ quan bầu cử, cơ quan hành chính, cơ quan tư pháp",
+            "D": "Cả ba đều đúng"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 7,
+        "question": "Câu 7: Tính xác định chặt chẽ về mặt hình thức là đặc trưng của:",
+        "options": {
+            "A": "Quy phạm đạo đức",
+            "B": "Quy phạm tập quán",
+            "C": "Quy phạm pháp luật",
+            "D": "Quy phạm tôn giáo"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 8,
+        "question": "Câu 8: Chức năng của pháp luật?",
+        "options": {
+            "A": "Lập hiến và lập pháp",
+            "B": "Giám sát tối cao",
+            "C": "Điều chỉnh các quan hệ xã hội",
+            "D": "Tất cả đều đúng"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 9,
+        "question": "Câu 9: Số lượng Phó thủ tướng theo pháp luật quy định là:",
+        "options": {
+            "A": "04",
+            "B": "05",
+            "C": "Quốc hội quyết định",
+            "D": "Tất cả đều sai"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 10,
+        "question": "Câu 10: Chủ thể của quan hệ pháp luật:",
+        "options": {
+            "A": "Bất kỳ cá nhân, tổ chức nào trong một Nhà nước",
+            "B": "Cá nhân, tổ chức được Nhà nước công nhận có khả năng tham gia vào các quan hệ pháp luật",
+            "C": "Cá nhân, tổ chức cụ thể có được những quyền và mang những nghĩa vụ pháp lý nhất định được chỉ ra trong các quan hệ pháp luật",
+            "D": "Tất cả đều đúng"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 11,
+        "question": "Câu 11: Cơ quan thuộc Chính phủ là:",
+        "options": {
+            "A": "Là cơ quan do Quốc hội thành lập",
+            "B": "Là cơ quan do Chính phủ thành lập",
+            "C": "Thành lập dựa trên chỉ đạo của Chủ tịch Quốc hội",
+            "D": "Là cơ quan do Thủ tướng Chính phủ thành lập"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 12,
+        "question": "Câu 12: Toà án nhân dân có bao nhiêu cấp",
+        "options": {
+            "A": "2 cấp",
+            "B": "3 cấp",
+            "C": "4 cấp",
+            "D": "5 cấp"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 13,
+        "question": "Câu 13: Sử dụng pháp luật là:",
+        "options": {
+            "A": "Không được làm những điều mà pháp luật cấm",
+            "B": "Phải làm những điều mà pháp luật bắt buộc bằng hành vi tích cực",
+            "C": "Có quyền thực hiện hay không thực hiện những điều mà pháp luật cho phép",
+            "D": "Tất cả đều sai"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 14,
+        "question": "Câu 14: Pháp luật là hệ thống các quy tắc xử sự mang tính …, do … ban hành (hoặc thừa nhận) để điều chỉnh các quan hệ xã hội phù hợp với … của giai cấp thống trị và được nhà nước bảo đảm thực hiện.",
+        "options": {
+            "A": "Bắt buộc – Quốc hội – ý chí",
+            "B": "Bắt buộc chung – Nhà nước – lý tưởng",
+            "C": "Bắt buộc – Quốc hội – lý tưởng",
+            "D": "Bắt buộc chung – Nhà nước – ý chí"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 15,
+        "question": "Câu 15: Chế tài có các loại sau:",
+        "options": {
+            "A": "Chế tài hình sự và chế tài hành chính",
+            "B": "Chế tài hình sự, chế tài hành chính và chế tài dân sự",
+            "C": "Chế tài hình sự, chế tài hành chính, chế tài kỷ luật và chế tài dân sự",
+            "D": "Chế tài hình sự, chế tài hành chính, chế tài kỷ luật, chế tài dân sự và chế tài bắt buộc"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 16,
+        "question": "Câu 16: Nguyên tắc không áp dụng hiệu lực hồi tố của văn bản pháp luật được hiểu là:",
+        "options": {
+            "A": "VBPL chỉ áp dụng trong phạm vi lãnh thổ",
+            "B": "VBPL chỉ áp dụng trong một thời gian nhất định",
+            "C": "VBPL không áp dụng đối với những hành vi xảy ra trước thời điểm văn bản đó có hiệu lực pháp luật",
+            "D": "Tất cả đều đúng"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 17,
+        "question": "Câu 17: Đâu không phải là ngành luật trong hệ thống pháp luật?",
+        "options": {
+            "A": "Ngành luật đất đai",
+            "B": "Ngành luật lao động",
+            "C": "Ngành luật quốc tế",
+            "D": "Ngành luật đầu tư"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 18,
+        "question": "Câu 18: Hình thức chính thể là … và trình tự thành lập … của nhà nước cùng với những … giữa các cơ quan đó. Hình thức chính thể có … là chính thể quân chủ và chính thể cộng hoà",
+        "options": {
+            "A": "Cách tổ chức - các cơ quan  - sự tác động - hai dạng cơ bản",
+            "B": "Cách sắp xếp - các cơ quan - mối quan hệ - hai dạng cơ bản",
+            "C": "Cách tổ chức - các cơ quan cao nhất - mối quan hệ - hai dạng cơ bản",
+            "D": "Cách sắp xếp - các cơ quan cao nhất - sự tác động - hai dạng cơ bản"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 19,
+        "question": "Câu 19: Chế định “Văn hoá, giáo dục, khoa học, công nghệ” thuộc ngành luật nào?",
+        "options": {
+            "A": "Ngành luật hành chính",
+            "B": "Ngành luật dân sự",
+            "C": "Ngành luật quốc tế",
+            "D": "Ngành luật Hiến pháp"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 20,
+        "question": "Câu 20: Đâu không phải là một trong những nội dung của quan điểm phi Macxit về nguồn gốc Nhà nước:",
+        "options": {
+            "A": "Hiện tượng xã hội tồn tại bất biến",
+            "B": "Mang bản chất giai cấp",
+            "C": "Ra đời từ yếu tố tinh thần",
+            "D": "Một thiết chế cần phải có"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 21,
+        "question": "Câu 21: Tuân thủ pháp luật là:",
+        "options": {
+            "A": "Không thực hiện những hành vi xử sự mà PL cấm",
+            "B": "Thực hiện các quyền của mình do PL quy định",
+            "C": "Thực hiện các nghĩa vụ mà PL quy định",
+            "D": "Tất cả đều đúng"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 22,
+        "question": "Câu 22: Hiệu lực của văn bản quy phạm pháp luật gồm:",
+        "options": {
+            "A": "Hiệu lực về thời gian và hiệu lực về không gian",
+            "B": "Hiệu lực về không gian và hiệu lực về đối tượng áp dụng",
+            "C": "Hiệu lực về thời gian và hiệu lực về đối tượng áp dụng",
+            "D": "Hiệu lực về thời gian, không gian và đối tượng áp dụng"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 23,
+        "question": "Câu 23: Phần tử cấu thành nhỏ nhất của hệ thống pháp luật:",
+        "options": {
+            "A": "Giả định hoặc quy định hoặc chế tài",
+            "B": "Điều luật",
+            "C": "Quy phạm pháp luật",
+            "D": "Tất cả đều sai"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 24,
+        "question": "Câu 24: Các quyết định áp dụng pháp luật có thể được ban hành bằng hình thức:",
+        "options": {
+            "A": "Bằng miệng",
+            "B": "Bằng văn bản",
+            "C": "Cả a và b đúng",
+            "D": "Cả a và b sai"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 25,
+        "question": "Câu 25: Sự kiện pháp lý có thể:",
+        "options": {
+            "A": "Làm phát sinh một quan hệ pháp luật cụ thể",
+            "B": "Làm thay đổi một quan hệ pháp luật cụ thể",
+            "C": "Làm chấm dứt một quan hệ pháp luật cụ thể",
+            "D": "Tất cả đều đúng"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 26,
+        "question": "Câu 26: Thực hiện quyết định áp dụng pháp luật:",
+        "options": {
+            "A": "Các đối tượng có liên quan có trách nhiệm thi hành quyết định",
+            "B": "Cơ quan ban hành cũng như những cơ quan có liên quan có trách nhiệm bảo đảm việc thi hành",
+            "C": "Cả A và B đều đúng",
+            "D": "Cả A và B đều sai"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 27,
+        "question": "Câu 27: Hành vi là:",
+        "options": {
+            "A": "Những hiện tượng của đời sống khách quan xảy ra không phụ thuộc vào ý chí con người",
+            "B": "Những sự kiện xảy ra phụ thuộc trực tiếp vào ý chí con người",
+            "C": "Cả a và b đúng",
+            "D": "Cả a và b sai"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 28,
+        "question": "Câu 28: Nhà nước nào cũng có chức năng:",
+        "options": {
+            "A": "Bảo đảm trật tự an toàn xã hội",
+            "B": "Tổ chức và quản lý nền kinh tế",
+            "C": "Đối nội và đối ngoại",
+            "D": "Thiết lập mối quan hệ ngoại giao"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 29,
+        "question": "Câu 29: Chủ thể nào có quyền tiến hành áp dụng pháp luật?",
+        "options": {
+            "A": "Cá nhân, tổ chức xã hội và doanh nghiệp",
+            "B": "CQNN, người có thẩm quyền",
+            "C": "Cả a và b đúng",
+            "D": "Cả a và b sai"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 30,
+        "question": "Câu 30: Các dấu hiệu của văn bản quy phạm pháp luật:",
+        "options": {
+            "A": "Có tính bắt buộc chung",
+            "B": "Được áp dụng nhiều lần",
+            "C": "Cả a và b đúng",
+            "D": "Cả a và b sai"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 31,
+        "question": "Câu 31: Khẳng định nào sau đây là đúng:",
+        "options": {
+            "A": "Muốn trở thành chủ thể quan hệ pháp luật trước hết phải là chủ thể pháp luật",
+            "B": "Đã là chủ thể quan hệ pháp luật thì là chủ thể pháp luật",
+            "C": "Đã là chủ thể quan hệ pháp luật thì có thể là chủ thể pháp luật, có thể không phải là chủ thể pháp luật",
+            "D": "và B"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 32,
+        "question": "Câu 32: Bản án đã có hiệu lực pháp luật được viện kiểm sát, tòa án có thẩm quyền kháng nghị theo thủ tục tái thẩm khi:",
+        "options": {
+            "A": "Người bị kết án, người bị hại, các đương sự, người có quyền và nghĩa vụ liên quan không đồng ý với phán quyết của tòa án",
+            "B": "Phát hiện ra tình tiết mới, quan trọng của vụ án",
+            "C": "Có sự vi phạm nghiêm trọng thủ tục tố tụng, vi phạm nghiêm trọng pháp luật trong quá trình giải quyết vụ án",
+            "D": "Cả ba đáp án trên"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 33,
+        "question": "Câu 33: Nguyên tắc pháp chế trong tổ chức và hoạt động của bộ máy nhà nước xuất hiện từ khi nào:",
+        "options": {
+            "A": "Từ khi xuất hiện Nhà nước chủ nô",
+            "B": "Từ khi xuất hiện Nhà nước phong kiến",
+            "C": "Từ khi xuất hiện Nhà nước tư sản",
+            "D": "Từ khi xuất hiện Nhà nước XHCN"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 34,
+        "question": "Câu 34: Hệ thống pháp luật nào sau đây là hệ thống pháp luật thành văn:",
+        "options": {
+            "A": "Hệ thống pháp luật Anh – Mỹ",
+            "B": "Hệ thống pháp luật Châu Âu lục địa",
+            "C": "Hệ thống pháp luật Xã hội chủ nghĩa",
+            "D": "và C đúng"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 35,
+        "question": "Câu 35: Hình thức thực hiện pháp luật nào cần phải có sự tham gia của Nhà nước:",
+        "options": {
+            "A": "Tuân thủ pháp luật",
+            "B": "Thi hành pháp luật",
+            "C": "Sử dụng pháp luật",
+            "D": "Áp dụng pháp luật"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 36,
+        "question": "Câu 36: Đâu không phải là ngành luật trong hệ thống pháp luật Việt Nam:",
+        "options": {
+            "A": "Ngành luật dân sự",
+            "B": "Ngành luật tố tụng dân sự",
+            "C": "Ngành luật doanh nghiệp",
+            "D": "Ngành luật tố tụng hình sự"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 37,
+        "question": "Câu 37: Hoạt động áp dụng tương tự quy phạm là:",
+        "options": {
+            "A": "Khi không có QPPL áp dụng trong trường hợp đó",
+            "B": "Khi có cả QPPL áp dụng cho trường hợp đó và có cả QPPL áp dụng cho trường hợp tương tự",
+            "C": "Khi không có QPPL áp dụng cho trường hợp đó và không có QPPP áp dụng cho trường hợp tương tự",
+            "D": "Khi không có QPPL áp dụng cho trường hợp đó nhưng có QPPL áp dụng cho trường hợp tương tự"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 38,
+        "question": "Câu 38: Trong HTPL Việt Nam, để được coi là một ngành luật độc lập khi:",
+        "options": {
+            "A": "Ngành luật đó phải có đối tượng điều chỉnh",
+            "B": "Ngành luật đó phải có phương pháp điều chỉnh",
+            "C": "Ngành luật đó phải có đầy đủ các VBQPPL",
+            "D": "Cả A và B"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 39,
+        "question": "Câu 39: Nguyên tắc chung của pháp luật trong Nhà nước pháp quyền là:",
+        "options": {
+            "A": "Cơ quan, công chức Nhà nước được làm mọi điều mà pháp luật không cấm; công dân và các tổ chức khác được làm mọi điều mà pháp luật không cấm",
+            "B": "Cơ quan, công chức Nhà nước được làm mọi điều mà pháp luật cho phép; công dân và các tổ chức khác được làm mọi điều mà pháp luật không cấm",
+            "C": "Cơ quan, công chức Nhà nước được làm mọi điều mà pháp luật không cấm; công dân và các tổ chức khác được làm mọi điều mà pháp luật cho phép",
+            "D": "Cơ quan, công chức Nhà nước được làm mọi điều mà pháp luật cho phép; công dân và các tổ chức khác được làm mọi điều mà pháp luật cho phép"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 40,
+        "question": "Câu 40: Điều kiện để làm phát sinh, thay đổi hay chấm dứt một quan hệ pháp luật:",
+        "options": {
+            "A": "Khi có QPPL điều chỉnh QHXH tương ứng",
+            "B": "Khi xuất hiện chủ thể pháp luật trong trường hợp cụ thể",
+            "C": "Khi xảy ra sự kiện pháp lý",
+            "D": "Cả ba đáp án"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 41,
+        "question": "Câu 41: Đâu không phải ngành luật trong hệ thống pháp luật Việt Nam:",
+        "options": {
+            "A": "Ngành luật kinh tế",
+            "B": "Ngành luật hành chính",
+            "C": "Ngành luật quốc tế",
+            "D": "Ngành luật cạnh tranh"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 42,
+        "question": "Câu 42: Theo pháp luật lao động Việt Nam, quy định chung về độ tuổi lao động là:",
+        "options": {
+            "A": "Từ đủ 9 tuổi",
+            "B": "Từ đủ 15 tuổi",
+            "C": "Từ đủ 18 tuổi",
+            "D": "Từ đủ 21 tuổi"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 43,
+        "question": "Câu 43: Khẳng định nào sau đây là đúng:",
+        "options": {
+            "A": "Chỉ có Nhà nước mới có quyền ban hành pháp luật để quản lý xã hội",
+            "B": "Không chỉ nhà nước mà cả TCXH cũng có quyền ban hành pháp luật",
+            "C": "TCXH chỉ có quyền ban hành pháp luật khi được nhà nước trao quyền",
+            "D": "Cả A và C"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 44,
+        "question": "Câu 44: Tuỳ theo mức độ phạm tội, tội phạm hình sự được chia thành các loại:",
+        "options": {
+            "A": "Tội phạm nghiêm trọng; tội phạm rất nghiêm trọng",
+            "B": "Tội phạm ít nghiêm trọng; tội phạm nghiêm trọng; tội phạm rất nghiêm trọng",
+            "C": "Tội phạm nghiêm trọng; tội phạm rất nghiêm trọng; tội phạm đặc biệt nghiêm trọng",
+            "D": "Tội phạm ít nghiêm trọng; tội phạm nghiêm trọng; tội phạm rất nghiêm trọng; tội phạm đặc biệt nghiêm trọng"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 45,
+        "question": "Câu 45: Để phân biệt ngành luật với các đạo luật, nhận định nào sau đây là đúng:",
+        "options": {
+            "A": "Đạo luật là văn bản chứa các QPPL, là nguồn của ngành luật",
+            "B": "Ngành luật là văn bản chứa các QPPL, là nguồn của đạo luật",
+            "C": "Cả A và B đều đúng",
+            "D": "Cả A và B đều sai"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 46,
+        "question": "Câu 46: Sự biến là:",
+        "options": {
+            "A": "Những hiện tượng của đời sống khách quan xảy ra không phụ thuộc vào ý chí con người",
+            "B": "Những sự kiện xảy ra phụ thuộc trực tiếp vào ý chí con người",
+            "C": "Những sự kiện xảy ra có thể phụ thuộc trực tiếp vào ý chí con người hoặc không phụ thuộc vào ý chí con người, tùy theo từng trường hợp cụ thể",
+            "D": "Cả A, B và C đều sai"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 47,
+        "question": "Câu 47: UBND và Chủ tịch UBND các cấp có quyền ban hành những loại VBPL nào:",
+        "options": {
+            "A": "Nghị quyết, quyết định",
+            "B": "Quyết định, chỉ thị",
+            "C": "Quyết định, chỉ thị, thông tư",
+            "D": "Nghị định, nghị quyết, quyết định, chỉ thị"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 48,
+        "question": "Câu 48: Có thể thay đổi hệ thống pháp luật bằng cách:",
+        "options": {
+            "A": "Ban hành mới VBPL",
+            "B": "Sửa đổi, bổ sung các VBPL hiện hành",
+            "C": "Đình chỉ, bãi bỏ các VBPL hiện hành",
+            "D": "Cả ba đáp án"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 49,
+        "question": "Câu 49: Chế định “khởi tố bị can và hỏi cung bị can” thuộc ngành luật nào:",
+        "options": {
+            "A": "Ngành luật dân sự",
+            "B": "Ngành luật tố tụng dân sự",
+            "C": "Ngành luật tố tụng hình sự",
+            "D": "Ngành luật hành chính"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 50,
+        "question": "Câu 50: Văn bản nào có hiệu lực cao nhất trong trong số các loại văn bản sau của HTPL Việt Nam:",
+        "options": {
+            "A": "Quyết định",
+            "B": "Nghị định",
+            "C": "Thông tư",
+            "D": "Chỉ thị"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 51,
+        "question": "Câu 51: Chế định “Tạm đình chỉ điều tra và kết thúc điều tra” thuộc ngành luật nào:",
+        "options": {
+            "A": "Ngành luật kinh tế",
+            "B": "Ngành luật tố tụng hình sự",
+            "C": "Ngành luật đất đai",
+            "D": "Ngành luật lao động"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 52,
+        "question": "Câu 52: Các đặc điểm, thuộc tính của một ngành luật:",
+        "options": {
+            "A": "Là một tiểu hệ thống lớn nhất của HTPL của một quốc gia",
+            "B": "Mỗi ngành luật điều chỉnh một lĩnh vực QHXH nhất định có tính đặc thù",
+            "C": "Cả A và B đều đúng",
+            "D": "Cả A và B đều sai"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 53,
+        "question": "Câu 53: Các biện pháp tăng cường pháp chế:",
+        "options": {
+            "A": "Đẩy mạnh công tác xây dựng pháp luật",
+            "B": "Tổ chức tốt công tác thực hiện pháp luật",
+            "C": "Tiến hành thường xuyên, kiên trì công tác kiểm tra, giám sát, xử lý nghiêm minh những vi phạm pháp luật",
+            "D": "Cả A, B và C đều đúng"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 54,
+        "question": "Câu 54: Hành vi là:",
+        "options": {
+            "A": "Những hiện tượng của đời sống khách quan xảy ra không phụ thuộc vào ý chí con người",
+            "B": "Những sự kiện xảy ra phụ thuộc trực tiếp vào ý chí con người",
+            "C": "Cả A và B đều đúng",
+            "D": "Cả A và B đều sai"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 55,
+        "question": "Câu 55: Theo quy định của Hiến pháp 2013, người có quyền công bố Hiến pháp và luật là:",
+        "options": {
+            "A": "Chủ tịch Quốc hội",
+            "B": "Chủ tịch nước",
+            "C": "Tổng bí thư",
+            "D": "Thủ tướng Chính phủ"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 56,
+        "question": "Câu 56: Trong các loại VBPL, văn bản chủ đạo:",
+        "options": {
+            "A": "Luôn luôn chứa đựng các QPPL",
+            "B": "Mang tính cá biệt – cụ thể",
+            "C": "Nêu lên các chủ trương, đường lối, chính sách",
+            "D": "Cả ba đều đúng"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 57,
+        "question": "Câu 57: Người lao động có quyền:",
+        "options": {
+            "A": "Tự do lựa chọn việc làm và nơi làm việc",
+            "B": "Lựa chọn nghề và nơi học nghề phù hợp",
+            "C": "Làm việc cho nhiều chủ sử dụng lao động nhưng phải đảm bảo các điều kiện đã cam kết, thỏa thuận",
+            "D": "Cả ba đều đúng"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 58,
+        "question": "Câu 58: Chủ thể của quan hệ pháp luật là:",
+        "options": {
+            "A": "Bất kỳ cá nhân, tổ chức nào trong một nhà nước",
+            "B": "Cá nhân, tổ chức được nhà nước công nhận có khả năng tham gia vào các QHPL",
+            "C": "Cá nhân, tổ chức cụ thể có được những quyền và mang những nghĩa vụ pháp lý nhất định được chỉ ra trong các QHPL cụ thể",
+            "D": "Cả ba đáp án"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 59,
+        "question": "Câu 59: Khẳng định nào sau đây là đúng:",
+        "options": {
+            "A": "Chỉ có CQNN hoặc người có thẩm quyền mới thực hiện hình thức ADPL",
+            "B": "Cơ quan TCXH không có quyền thực hiện hình thức ADPL",
+            "C": "Cơ quan TCXH có quyền thực hiện hình thức ADPL khi nhà nước trao quyền",
+            "D": "Cả A, B và C đều đúng"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 60,
+        "question": "Câu 60: Hiệu lực của VBQPPL bao gồm:",
+        "options": {
+            "A": "Hiệu lực về thời gian; hiệu lực về không gian",
+            "B": "Hiệu lực về không gian; hiệu lực về đối tượng áp dụng",
+            "C": "Hiệu lực về thời gian; hiệu lực về đối tượng áp dụng",
+            "D": "Hiệu lực về thời gian; hiệu lực về không gian; hiệu lực về đối tượng áp dụng"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 61,
+        "question": "Câu 61: Nguyên tắc chung của pháp luật trong Nhà nước pháp quyền là:",
+        "options": {
+            "A": "Pháp luật là đạo đức tối thiểu",
+            "B": "Đạo đức là pháp luật tối đa",
+            "C": "Cả A và B đều đúng",
+            "D": "Cả A và B đều sai"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 62,
+        "question": "Câu 62: Đạo luật nào dưới đây quy định một cách cơ bản về chế độ chính trị, chế độ kinh tế, văn hóa, xã hội và tổ chức bộ máy nhà nước:",
+        "options": {
+            "A": "Bộ luật dân sự",
+            "B": "Bộ luật hình sự",
+            "C": "Hiến pháp",
+            "D": "Cả A, B và C đều đúng"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 63,
+        "question": "Câu 63: Chế định “giao dịch dân sự” thuộc ngành luật nào:",
+        "options": {
+            "A": "Ngành luật kinh tế",
+            "B": "Ngành luật tài chính",
+            "C": "Ngành luật đất đai",
+            "D": "Ngành luật dân sự"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 64,
+        "question": "Câu 64: Tính xác định chặt chẽ về mặt hình thức là thuộc tính (đặc trưng) của:",
+        "options": {
+            "A": "Quy phạm đạo đức",
+            "B": "Quy phạm tập quán",
+            "C": "Quy phạm pháp luật",
+            "D": "Quy phạm tôn giáo"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 65,
+        "question": "Câu 65: Thoả ước lao động tập thể là văn bản được ký kết giữa:",
+        "options": {
+            "A": "Người lao động và người sử dụng lao động",
+            "B": "Người sử dụng lao động và đại diện người lao động",
+            "C": "Người lao động và đại diện người lao động",
+            "D": "Cả ba đều đúng"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 66,
+        "question": "Câu 66: Trong quá trình tố tụng:",
+        "options": {
+            "A": "Chỉ có vụ án dân sự mới có giai đoạn khởi tố",
+            "B": "Chỉ có vụ án hình sự mới giai đoạn khởi tố",
+            "C": "Cả vụ án dân sự và cả vụ án hình sự đều phải trải qua đoạn khởi tố",
+            "D": "Tất cả đều sai"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 67,
+        "question": "Câu 67: Các loại vi phạm pháp luật:",
+        "options": {
+            "A": "Vi phạm hình sự",
+            "B": "Vi phạm hình sự, vi phạm hành chính",
+            "C": "Vi phạm hình sự, vi phạm hành chính và vi phạm dân sự",
+            "D": "Vi phạm hình sự, vi phạm hành chính, vi phạm dân sự và vi phạm kỉ luật"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 68,
+        "question": "Câu 68: Quyết định áp dụng pháp luật có thể được ban hành bằng hình thức:",
+        "options": {
+            "A": "Bằng miệng",
+            "B": "Bằng văn bản",
+            "C": "Cả A và B sai",
+            "D": "Có thể bằng miện hoặc bằng văn bản tuỳ thuộc từng trường hợp cụ thể"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 69,
+        "question": "Câu 69: Năng lực pháp luật là:",
+        "options": {
+            "A": "Khả năng của chủ thể có được các quyền chủ thể và mang các nghĩa vụ pháp lý mà nhà nước thừa nhận",
+            "B": "Khả năng của chủ thể được nhà nước thừa nhận, bằng các hành vi của mình thực hiện các quyền chủ thể và nghĩa vụ pháp lý, tham gia vào các QHPL",
+            "C": "Cả A và B đều đúng",
+            "D": "Cả A và B đều sai"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 70,
+        "question": "Câu 70: Hành vi vi phạm tập quán:",
+        "options": {
+            "A": "Không bao giờ vi phạm pháp luật",
+            "B": "Có thể bao gồm cả vi phạm pháp luật",
+            "C": "Cả A và B đều đúng",
+            "D": "Cả A và B đều sai"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 71,
+        "question": "Câu 71: Lỗi  là yếu tố bắt buộc của yếu tố nào trong các yếu tố cấu thành vi phạm pháp luật?",
+        "options": {
+            "A": "Chủ thể",
+            "B": "Mặt chủ quan",
+            "C": "Mặt khách quan",
+            "D": "Khách thể"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 72,
+        "question": "Câu 72: Chế định “Quyền và nghĩa vụ cơ bản của công dân” thuộc đối tượng điều chỉnh của ngành luật nào sau đây:",
+        "options": {
+            "A": "Luật Hành Chính",
+            "B": "Luật Hình sự",
+            "C": "Luật Tố tụng dân dự",
+            "D": "Luật Hiến pháp"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 73,
+        "question": "Câu 73: Áp dụng trách nhiệm kỷ luật thuộc thẩm quyền của:",
+        "options": {
+            "A": "Toà án nhân dân",
+            "B": "Cơ quan hành chính nhà nước",
+            "C": "Thủ trưởng cơ quan đơn vị có người vi phạm kỷ luật áp dụng",
+            "D": "Bên bị vi phạm kỷ luật áp dụng"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 74,
+        "question": "Câu 74: Thực hiện pháp luật là:",
+        "options": {
+            "A": "Hành vi xử sự cụ thể và thực tế của cá nhân hay tổ chức nhằm thực hiện những quyền và nghĩa vụ pháp lý.",
+            "B": "Quá trình hoạt động có mục đích làm cho những quy định của pháp luật trở thành hoạt động thực tế của các chủ thể pháp luật.",
+            "C": "Quá trình đưa pháp luật đi vào thực tiễn thông qua những hành vi của những đối tượng mà pháp luật điều chỉnh phù hợp với quy định của pháp luật",
+            "D": "A, B và C đều đúng."
+        },
+        "answer": "D"
+    },
+    {
+        "id": 75,
+        "question": "Câu 75: Thông thường vi phạm pháp luật được phân thành các loại:",
+        "options": {
+            "A": "Tội phạm và vi phạm pháp luật khác",
+            "B": "Vi phạm hình sự; vi phạm dân sự; vi phạm hành chính và vi phạm kỷ luật",
+            "C": "Tùy theo mức độ nguy hiểm của hành vi",
+            "D": "Vi phạm luật tài chính, vi phạm luật đất đai, vi phạm lao động, vi phạm hôn nhân"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 76,
+        "question": "Câu 76: Chủ thể có hành vi trái pháp luật thì:",
+        "options": {
+            "A": "Phải chịu trách nhiệm pháp lý",
+            "B": "Không phải chịu trách nhiệm pháp lý",
+            "C": "Có thể phải chịu trách nhiệm pháp lý hoặc không, tùy theo từng trường hợp cụ thể",
+            "D": "Cả A, B và C đều sai"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 77,
+        "question": "Câu 77: Thực hiện pháp luật có bao nhiêu mấy hình thức?",
+        "options": {
+            "A": "2",
+            "B": "3",
+            "C": "4",
+            "D": "5"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 78,
+        "question": "Câu 78: Chế định “Văn hóa, giáo dục, khoa học, công nghệ” thuộc ngành luật nào:",
+        "options": {
+            "A": "Ngành luật hành chính",
+            "B": "Ngành luật dân sự",
+            "C": "Ngành luật quốc tế",
+            "D": "Ngành luật hiến pháp"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 79,
+        "question": "Câu 79: Các yếu tố cấu thành vi phạm pháp luật bao gồm:",
+        "options": {
+            "A": "Hành vi, lỗi, động cơ, mục đích",
+            "B": "Hành vi, hậu quả. lỗi, mặt khách quan, mặt chủ quan",
+            "C": "Mặt khách quan. khách thể, nội dung, chủ thể",
+            "D": "Mặt khách quan, chủ thể, mặt chủ quan, khách thể"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 80,
+        "question": "Câu 80: Vi phạm pháp luật là:",
+        "options": {
+            "A": "Hành vi trái quy định của pháp luật, có lỗi",
+            "B": "Do chủ thể có năng lực trách nhiệm pháp lý thực hiện",
+            "C": "Xâm hại đến quan hệ xã hội được pháp luật bảo vệ",
+            "D": "Cả A, B, C"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 81,
+        "question": "Câu 81: Việc xem xét các phương tiện, phương pháp, thủ đoạn, thời gian, địa điểm phạm tội là họ đã xác định yếu tố cấu thành nào của vi phạm pháp luật?",
+        "options": {
+            "A": "Chủ thể",
+            "B": "Khách thể",
+            "C": "Mặt chủ quan",
+            "D": "Mặt khách quan"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 82,
+        "question": "Câu 82: Các hình thức xử phạt bổ sung trong luật hành chính:",
+        "options": {
+            "A": "Cảnh cáo, phạt tiền",
+            "B": "Buộc cải chính thông tin sai sự thật hoặc gây nhầm lẫn",
+            "C": "Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn",
+            "D": "Buộc khôi phục lại tình trạng ban đầu"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 83,
+        "question": "Câu 83: Trong các hình thức thực hiện pháp luật, hình thức nào luôn luôn có sự tham gia của Nhà nước thông qua các cơ quan nhà nước có thẩm quyền?",
+        "options": {
+            "A": "Tuân thủ pháp luật",
+            "B": "Sử dụng pháp luật",
+            "C": "Thi hành pháp luật",
+            "D": "Áp dụng pháp luật"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 84,
+        "question": "Câu 84: Việc truy cứu trách nhiệm pháp lý:",
+        "options": {
+            "A": "Chỉ được áp dụng khi có hành vi vi phạm pháp luật xảy ra trong xã hội",
+            "B": "Là quá trình nhà nước tổ chức cho các chủ thể vi phạm pháp luật thực hiện bộ phận chế tài của quy phạm pháp luật",
+            "C": "Là quá trình nhà nước xử lý hành vi vi phạm pháp luật",
+            "D": "Cả A, B, C đều đúng"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 85,
+        "question": "Câu 85: Hành vi vi phạm pháp luật:",
+        "options": {
+            "A": "Không bao giờ vi phạm đạo đức",
+            "B": "Có thể bao gồm cả vi phạm đạo đức",
+            "C": "Cả A và B đều đúng",
+            "D": "Cả A và B đều sai"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 86,
+        "question": "Câu 86: Từ khi thành lập nước Việt Nam Dân chủ Cộng hoà đến nay, nước ta đã có mấy bản Hiến pháp?",
+        "options": {
+            "A": "2",
+            "B": "3",
+            "C": "4",
+            "D": "5"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 87,
+        "question": "Câu 87: Chủ thể của vi phạm pháp luật phải có:",
+        "options": {
+            "A": "Năng lực pháp luật và năng lực hành vi",
+            "B": "Năng lực chủ thể",
+            "C": "Năng lực trách nhiệm pháp lý",
+            "D": "Cả A, B và C đều đúng"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 88,
+        "question": "Câu 88: Độ tuổi tối thiểu mà cá nhân có thể phải chịu trách nhiệm hành chính là:",
+        "options": {
+            "A": "Từ đủ 14 tuổi trở lên",
+            "B": "Từ đủ 16 tuổi trở lên",
+            "C": "Từ đủ 18 tuổi trở lên",
+            "D": "Từ đủ 21 tuổi trở lên"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 89,
+        "question": "Câu 89: Để truy cứu trách nhiệm pháp lý cho một chủ thể phải:",
+        "options": {
+            "A": "Xác định được đủ các yếu tố cấu thành của vi phạm pháp luật",
+            "B": "Xác định được chủ thể, khách thể, mặt khách quan và mặt chủ quan của vi phạm pháp luật",
+            "C": "và B đều sai",
+            "D": "và B đều đúng"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 90,
+        "question": "Câu 90: Sử dụng pháp luật là:",
+        "options": {
+            "A": "Không làm những điều mà pháp luật cấm bằng hành vi thụ động",
+            "B": "Phải làm những điều mà pháp luật bắt buộc bằng hành vi tích cực",
+            "C": "Thực hiện các quyền mà pháp luật quy định",
+            "D": "Cả A, B và C đều sai"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 91,
+        "question": "Câu 91: Đâu là hình thức xử phạt chính trong xử phạt vi phạm hành chính:",
+        "options": {
+            "A": "Cảnh cáo và phạt tiền",
+            "B": "Tước quyền sử dụng giấy phép và tịch thu tang vật phương tiện vi phạm",
+            "C": "Cả A và B đều đúng",
+            "D": "Cả A và B đều sai"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 92,
+        "question": "Câu 92: Nhà nước ta đã có những bản hiến pháp nào?",
+        "options": {
+            "A": "Hiến pháp 1946 - Hiến pháp 1954 - Hiến pháp 1980 - Hiến pháp 1992",
+            "B": "Hiến pháp 1945 - Hiến pháp 1959 - Hiến pháp 1980 - Hiến pháp 1992",
+            "C": "Hiến pháp 1946 - Hiến pháp 1959 - Hiến pháp 1980 - Hiến pháp 1992",
+            "D": "Hiến pháp 1946 - Hiến pháp 1959 - Hiến pháp 1980 - Hiến pháp 1992- Hiến pháp 2013."
+        },
+        "answer": "D"
+    },
+    {
+        "id": 93,
+        "question": "Câu 93: Không thi hành án tử hình đối với phụ nữ:",
+        "options": {
+            "A": "Có thai, phụ nữ đang nuôi con dưới 12 tháng tuổi",
+            "B": "Có thai, phụ nữ đang nuôi con dưới 24 tháng tuổi",
+            "C": "Có thai, phụ nữ đang nuôi con dưới 36 tháng tuổi",
+            "D": "Có thai, phụ nữ đang nuôi con dưới 48 tháng tuổi"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 94,
+        "question": "Câu 94: Hình phạt tịch thu tài sản:",
+        "options": {
+            "A": "Là hình phạt chính",
+            "B": "Là hình phạt bổ sung",
+            "C": "Vừa là hình phạt chính, vừa là hình phạt bổ sung",
+            "D": "Cả A, B và C đều sai"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 95,
+        "question": "Câu 95: Nguyên tắc pháp chế XHCN có nội dung cơ bản là:",
+        "options": {
+            "A": "Tôn trọng pháp luật XHCN",
+            "B": "Thực hiện nghiêm chỉnh pháp luật XHCN",
+            "C": "Tuân thủ nghiêm chỉnh pháp luật",
+            "D": "Cả A, B, C đều đúng"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 96,
+        "question": "Câu 96: Nếu không có kỳ họp bất thường, theo quy định của pháp luật Việt Nam, mỗi năm Quốc hội triệu tập mấy kỳ họp:",
+        "options": {
+            "A": "1 kỳ",
+            "B": "2 kỳ",
+            "C": "3 kỳ",
+            "D": "Không có quy định phải triệu tập mấy kỳ họp"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 97,
+        "question": "Câu 97: Loại vi phạm pháp luật nào gây hậu quả lớn nhất cho xã hội:",
+        "options": {
+            "A": "Vi phạm hình sự",
+            "B": "Vi phạm hành chính",
+            "C": "Vi phạm dân sự",
+            "D": "Vi phạm kỷ luật"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 98,
+        "question": "Câu 98: Theo quy định của Bộ luật hình sự Việt Nam, độ tuổi nhỏ nhất có thể chịu trách nhiệm hình sự là:",
+        "options": {
+            "A": "Từ đủ 6 tuổi",
+            "B": "Từ đủ 14 tuổi",
+            "C": "Từ đủ 16 tuổi",
+            "D": "Từ đủ 18 tuổi"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 99,
+        "question": "Câu 99: Mặt chủ quan của vi phạm pháp luật gồm:",
+        "options": {
+            "A": "Lỗi cố ý và lỗi vô ý",
+            "B": "Cố ý trực tiếp và cố ý gián tiếp; Vô ý vì quá tự tin và vô ý vì quá cẩu thả",
+            "C": "Lỗi; động cơ, mục đích",
+            "D": "Hành vi trái pháp luật và hậu quả nguy hiểm cho xã hội"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 100,
+        "question": "Câu 100: Một người bị coi là có tội khi:",
+        "options": {
+            "A": "Bị cơ quan công an bắt theo lệnh bắt của Viện kiểm sát",
+            "B": "Bị cơ quan công an khởi tố, điều tra về hành vi vi phạm pháp luật",
+            "C": "Bị Tòa án đưa ra xét xử công khai",
+            "D": "Bị Tòa án ra bản án kết tội có hiệu lực pháp luật"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 101,
+        "question": "Câu 101: Khẳng định nào là đúng:",
+        "options": {
+            "A": "Mọi hành vi trái pháp luật đều là hành vi vi phạm pháp luật",
+            "B": "Mọi hành vi vi phạm pháp luật đều là hành vi trái pháp luật",
+            "C": "Hành vi trái pháp luật có thể là vi phạm pháp luật, có thể không phải là vi phạm pháp luật",
+            "D": "Cả B và C đều đúng"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 102,
+        "question": "Câu 102: Hình phạt cấm đảm nhiệm những chức vụ, làm những nghề hoặc công việc nhất định:",
+        "options": {
+            "A": "Là hình phạt chính",
+            "B": "Là hình phạt bổ sung",
+            "C": "Vừa là hình phạt chính, vừa là hình phạt bổ sung",
+            "D": "Cả A, B và C đều sai"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 103,
+        "question": "Câu 103: Phương pháp điều chỉnh đặc trưng của ngành luật hành chính là:",
+        "options": {
+            "A": "Bình đẳng",
+            "B": "Mệnh lệnh đơn phương",
+            "C": "Phối hợp",
+            "D": "Chế ước"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 104,
+        "question": "Câu 104: Theo Bộ luật Dân sự Việt Nam, một tổ chức được công nhận là một pháp nhân khi thoả mãn điều kiện:",
+        "options": {
+            "A": "Được thành lập hợp pháp, có cơ cấu tổ chức chặt chẽ",
+            "B": "Có tài sản độc lập và tự chịu trách nhiệm bằng chính tài sản đó",
+            "C": "Nhân danh mình tham gia vào quan hệ pháp luật",
+            "D": "Khi có đủ các điều kiện trên"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 105,
+        "question": "Câu 105: Theo quy định của Bộ luật hình sự Việt Nam thì hệ thống hình phạt gồm:",
+        "options": {
+            "A": "Hình phạt tù giam và các hình phạt khác",
+            "B": "Hình phạt cơ bản và hình phạt không cơ bản",
+            "C": "Hình phạt chủ yếu và hình phạt không chủ yếu",
+            "D": "Hình phạt chính và hình phạt bổ sung"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 106,
+        "question": "Câu 106: Hiến pháp xuất hiện:",
+        "options": {
+            "A": "Từ nhà nước chủ nô",
+            "B": "Từ nhà nước phong kiến",
+            "C": "Từ nhà nước tư sản",
+            "D": "Từ nhà nước XHCN"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 107,
+        "question": "Câu 107: Tội phạm được chia thành các loại:",
+        "options": {
+            "A": "Tội phạm nghiêm trọng; tội phạm rất nghiêm trọng",
+            "B": "Tội phạm ít nghiêm trọng; tội phạm nghiêm trọng; tội phạm rất nghiêm trọng",
+            "C": "Tội phạm ít nghiêm trọng; tội phạm nghiêm trọng",
+            "D": "Tội phạm ít nghiêm trọng; tội phạm nghiêm trọng; tội phạm rất nghiêm trọng; tội phạm đặc biệt nghiêm trọng"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 108,
+        "question": "Câu 108: Cơ quan nào có thẩm quyền hạn chế năng lực hành vi dân sự của cá nhân:",
+        "options": {
+            "A": "Viện kiểm sát nhân dân",
+            "B": "Tòa án nhân dân",
+            "C": "Ủy ban nhân dân cấp xã",
+            "D": "Quốc hội"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 109,
+        "question": "Câu 109: Vi phạm pháp luật được tạo thành bởi mấy yếu tố?",
+        "options": {
+            "A": "2",
+            "B": "3",
+            "C": "4",
+            "D": "5"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 110,
+        "question": "Câu 110: Dấu hiệu của vi phạm pháp luật là:",
+        "options": {
+            "A": "Hành vi xác định của con người",
+            "B": "Hành vi trái pháp luật, có lỗi của chủ thể thực hiện hành vi đó",
+            "C": "Chủ thể thực hiện hành vi trái pháp luật có năng lực trách nhiệm pháp lý",
+            "D": "Bao gồm cả A, B, C"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 111,
+        "question": "Câu 111: Theo Luật Hình sự Việt Nam, hình phạt nào sau đây không phải là hình phạt bổ sung:",
+        "options": {
+            "A": "Tước 1 số quyền công dân",
+            "B": "Quản chế",
+            "C": "Cảnh cáo",
+            "D": "Tịch thu 1 phần hoặc toàn bộ tài sản"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 112,
+        "question": "Câu 112: Theo Luật Hình sự Việt Nam, hình phạt nào sau đây không phải là hình phạt chính:",
+        "options": {
+            "A": "Tù có thời hạn",
+            "B": "Cảnh cáo",
+            "C": "Cải tạo không giam giữ",
+            "D": "Quản chế"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 113,
+        "question": "Câu 113: Quyền tham gia ký hợp đồng lao động đối với cá nhân từ bao nhiêu tuổi trở lên:",
+        "options": {
+            "A": "Từ đủ 14 tuổi",
+            "B": "Từ đủ 15 tuổi",
+            "C": "Từ đủ 16 tuổi",
+            "D": "Từ đủ 18 tuổi"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 114,
+        "question": "Câu 114: Khẳng định nào sau đây là đúng:",
+        "options": {
+            "A": "Chỉ có ngành luật hình sự mới quy định tội phạm và hình phạt",
+            "B": "Chỉ có ngành luật tố tụng hình sự mới quy định tội phạm và hình phạt",
+            "C": "Ngành luật hình sự và ngành luật tố tụng hình sự đều quy định tội phạm và hình phạt",
+            "D": "Cả A, B và C đều sai"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 115,
+        "question": "Câu 115: Phương pháp điều chỉnh đặc trưng của ngành luật dân sự là:",
+        "options": {
+            "A": "Bình đẳng, thỏa thuận",
+            "B": "Bình đẳng kết hợp mệnh lệnh",
+            "C": "Bình đẳng, tùy nghi",
+            "D": "Mệnh lệnh quyền uy"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 116,
+        "question": "Câu 116: Chế độ sở hữu đất đai của Nhà nước CHXHCN Việt Nam là:",
+        "options": {
+            "A": "Chế độ sở hữu tư nhân",
+            "B": "Chế độ sở hữu toàn dân",
+            "C": "Chế độ sở hữu tập thể",
+            "D": "Cả A, B và C đều đúng"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 117,
+        "question": "Câu 117: Luật hình sự điều chỉnh:",
+        "options": {
+            "A": "Quan hệ xã hội phát sinh giữa Nhà nước với người vi phạm pháp luật",
+            "B": "Quan hệ xã hội phát sinh giữa Nhà nước với người thực hiện hành vi nguy hiểm cho xã hội",
+            "C": "Quan hệ xã hội phát sinh giữa Nhà nước với người thực hiện hành vi phạm tội được quy định trong Bộ luật hình sự",
+            "D": "Quan hệ xã hội phát sinh giữa Nhà nước với tổ chức phạm tội"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 118,
+        "question": "Câu 118: Khẳng định nào sau đây là đúng:",
+        "options": {
+            "A": "Quốc hội có thẩm quyền quy định tội phạm và hình phạt trong Bộ luật Hình sự",
+            "B": "Tòa án nhân dân tối cao có thẩm quyền quy định tội phạm và hình phạt",
+            "C": "Chính phủ có thẩm quyền quy định tội phạm và hình phạt",
+            "D": "Cả A, B và C đều đúng"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 119,
+        "question": "Câu 119: Chế định “Tài sản và quyền sở hữu” thuộc ngành luật nào:",
+        "options": {
+            "A": "Ngành luật kinh tế",
+            "B": "Ngành luật hôn nhân và gia đình",
+            "C": "Ngành luật lao động",
+            "D": "Ngành luật dân sự"
+        },
+        "answer": "D"
+    },
+    {
+        "id": 120,
+        "question": "Câu 120: Nội dung của quyền sở hữu bao gồm:",
+        "options": {
+            "A": "Quyền chiếm hữu",
+            "B": "Quyền sử dụng",
+            "C": "Quyền định đoạt",
+            "D": "Bao gồm cả A, B, C"
+        },
+        "answer": "D"
+    }
+]
